@@ -1,0 +1,48 @@
+.top{
+    display: flex;
+    flex-direction: row;
+    width: 100% ;
+    height: 77px;
+    background-color: #F4F4F4;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 10px;
+    gap: 10px;
+}
+
+ .top .search-icon,
+ .top .notification{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #D1D1D1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.top .user {
+    display: flex;
+    flex-direction: row;
+    padding: 8px;
+}
+
+.top .user img{
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+}
+
+.top .user .user-info{
+    margin-left: 10px;
+}
+
+.top .user .user-info p,
+.top .user .user-info span{
+    color: #6A6B6D;
+    font-size: 16px;
+    font-weight: 500;
+}

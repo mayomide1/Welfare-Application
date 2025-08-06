@@ -1,0 +1,78 @@
+.support{
+    display: flex;
+}
+
+.support .support-content{
+    width: 100%;
+}
+
+.support-main{
+    width: 100%;
+    height: 91.5%;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    background-color: #0000008F;
+}
+
+.support-main .support-modal{
+    width: 571px;
+    height: 448px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 32px;
+    border-radius: 10px;
+    background-color: #fff;
+    margin: 50px 0;
+}
+
+.support-main .support-modal h2{ 
+    font-size: 20px;
+    font-weight: 500;
+    color: #494B50;
+}
+
+.support-main .support-modal label{ 
+    font-size: 16px;
+    font-weight: 500;
+    color: #494B50;
+}
+
+.support-main .support-modal input:first-of-type{
+    width: 500px;
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid #DEDEDE;
+    margin: 0 auto;
+    padding: 5px ;
+    font-size: 16px;
+}
+
+.support-main .support-modal textarea{
+    width: 500px;
+    height: 101px;
+    border-radius: 5px;
+    border: 1px solid #DEDEDE;
+    margin: 0 auto;
+    padding: 5px ;
+    font-size: 16px;
+}
+
+.support-main .support-modal button{
+    width: 503px;
+    margin: 0 auto;
+    height: 49px;
+    border: 1px solid #DEDEDE;
+    background-color: #092C4C;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.support-main .support-modal button:active{
+    background-color: hsl(209, 79%, 9%);
+}

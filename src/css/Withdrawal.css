@@ -1,0 +1,7 @@
+.withdrawal{
+    display: flex;
+}
+
+.withdrawal .withdrawal-content{
+    width: 100%;
+}

@@ -1,0 +1,29 @@
+.left{
+    background-color: #092C4C;
+    width: 50%;
+    height: 100vh;
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+    padding: 10px;
+}
+
+
+.left .first-bar{
+    width: 178px;
+    height: 318px;
+    background-color: #FFFFFF1F;
+}   
+
+.left .second-bar{
+    width: 178px;
+    height: 382px;
+    background-color: #FFFFFF1F;
+}
+
+
+@media screen and (max-width: 767px){
+ .left{
+    display: none ;
+ }
+}

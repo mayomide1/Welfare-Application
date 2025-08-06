@@ -1,0 +1,7 @@
+.product{
+    display: flex;
+}
+
+.product .product-content{
+    width: 100%;
+}

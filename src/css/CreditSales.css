@@ -1,0 +1,7 @@
+.sales{
+    display: flex;
+}
+
+.sales .sales-content{
+    width: 100%;
+}

@@ -1,0 +1,162 @@
+.dashboard{
+    display: flex;
+    width: 100%;
+}
+
+.dashboard .dashboard-content{
+    display: flex;
+    flex-direction: column;
+    width: 100% ;
+}
+
+.dashboard .dashboard-content .dashboard-main{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    background-color: #E5E9EA;
+    border: none;
+}
+
+.dashboard .dashboard-content .dashboard-main h2{
+    color: #494B50;
+    font-size: 20px;
+}
+
+.dashboard .dashboard-content .dashboard-main .cards{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 5px;
+    justify-content: space-evenly;
+    margin: 0 0 30px 0;
+    border: none;
+}
+
+.dashboard .dashboard-content .dashboard-main .cards .card{
+    width: 250px;
+    height: 160px;
+    background-color: #fff;
+    padding: 8px;
+}
+
+.dashboard .dashboard-content .dashboard-main .cards .card .card-top{
+    display: flex;
+    justify-content: space-between;
+    background-color: #fff;
+    align-items: center;
+}
+
+.dashboard .dashboard-content .dashboard-main .cards .card .card-top p{
+    font-size: 14px;
+    font-weight: 400;
+    color: #092C4C;
+}
+
+.dashboard .dashboard-content .dashboard-main .cards .card .card-top .icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #092C4C;
+    color: #fff;
+    font-size: 30px;
+}
+
+
+.dashboard .dashboard-content .dashboard-main .cards .card h2{
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 20px 0;
+
+}
+
+.dashboard .dashboard-content .dashboard-main .cards .card button{
+    background-color: #092C4C;
+    width: 70%;
+    height: 34px;
+    border: none;
+    margin: 10px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    cursor: pointer;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 400;
+    border-radius: 5px;
+}
+
+.dashboard .dashboard-content .dashboard-main .cards .card .buttons{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 10px;
+    margin-top: -10px;
+}
+.dashboard .dashboard-content .dashboard-main .histories{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 10px;
+}
+
+.dashboard .dashboard-content .dashboard-main .histories .history {
+  width: 540px;
+  padding: 10px;
+}
+
+.dashboard .dashboard-content .dashboard-main .histories .history .header{
+    display: flex;
+    justify-content: space-between;
+}
+
+.dashboard .dashboard-content .dashboard-main .histories .history .header p:hover{
+    cursor: pointer;
+    color: #092C4C;
+}
+
+
+.dashboard .dashboard-content .dashboard-main .histories .history table{
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 12px;
+  background-color: #fff;
+}
+
+.dashboard .dashboard-content .dashboard-main .histories .history table th{
+  padding: 12px 20px;
+  background-color: #092C4C;
+  color: #D7D7D8;
+  font-size: 16px;
+  text-align: center;
+}
+ .dashboard .dashboard-content .dashboard-main .histories .history table td{
+  padding: 12px 20px;
+  font-size: 14px;
+  text-align: center;
+  color: #756F6F;
+ }
+
+ .dashboard .dashboard-content .dashboard-main .end{
+    width: 97%;
+    background-color: #fff;
+    height: auto;
+    padding: 15px;
+ }
+
+  .dashboard .dashboard-content .dashboard-main .end h2{
+    font-size: 20px;
+    font-weight: 500;
+    color: #676A6D;
+ }
+
+   .dashboard .dashboard-content .dashboard-main .end p{
+    font-size: 14px;
+    font-weight: 400;
+    color: #676A6D;
+    margin-top: 5px;
+ }
